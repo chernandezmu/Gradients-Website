@@ -1,0 +1,33 @@
+---
+const { title, gradient } = Astro.props
+---
+
+<div class="bg-zinc-900 rounded-[32px] overflow-hidden border border-zinc-800 hover:scale-[1.01] transition-all duration-300 shadow-2xl">
+
+  <div
+    class="h-72 w-full"
+    style={`background: ${gradient}`}
+  />
+
+  <div class="p-6">
+
+    <div class="flex items-center justify-between mb-4">
+      <h3 class="text-xl font-black">
+        {title}
+      </h3>
+
+      <button
+        class="copy-btn bg-white text-black px-4 py-2 rounded-xl font-bold hover:bg-zinc-300 transition"
+        data-gradient={gradient}
+      >
+        Copiar
+      </button>
+    </div>
+
+    <div class="bg-black/50 border border-zinc-800 rounded-2xl p-4 overflow-auto">
+      <code class="text-green-400 text-xs break-all leading-relaxed">
+        background: {gradient};
+      </code>
+    </div>
+  </div>
+</div>

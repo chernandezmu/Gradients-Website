@@ -1,0 +1,72 @@
+---
+import '../styles/global.css'
+
+const { title = 'Gradient Playground' } = Astro.props
+---
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+  <meta charset="UTF-8" />
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  />
+
+  <title>{title}</title>
+
+  <link
+    rel="preconnect"
+    href="https://fonts.googleapis.com"
+  />
+
+  <link
+    rel="preconnect"
+    href="https://fonts.gstatic.com"
+    crossorigin
+  />
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
+    rel="stylesheet"
+  />
+
+</head>
+
+<body class="bg-[#05060A] text-white min-h-screen overflow-x-hidden">
+
+  <!-- BACKGROUND -->
+  <div class="fixed inset-0 -z-50 overflow-hidden">
+
+    <!-- GRID -->
+    <div
+      class="absolute inset-0 opacity-[0.04]"
+      style="
+        background-image:
+        linear-gradient(rgba(255,255,255,0.08) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,0.08) 1px, transparent 1px);
+        background-size: 60px 60px;
+      "
+    ></div>
+
+    <!-- GLOW -->
+    <div
+      id="bgGlowLeft"
+      class="absolute top-0 left-0 w-[700px] h-[700px] blur-[180px] opacity-20 transition-all duration-500"
+    ></div>
+
+    <div
+      id="bgGlowRight"
+      class="absolute bottom-0 right-0 w-[700px] h-[700px] blur-[180px] opacity-20 transition-all duration-500"
+    ></div>
+
+  </div>
+
+  <slot />
+
+</body>
+
+</html>

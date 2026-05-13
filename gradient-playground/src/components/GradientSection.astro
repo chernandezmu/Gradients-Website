@@ -1,0 +1,58 @@
+---
+import GradientCard from './GradientCard.astro'
+
+const {
+  title,
+  description,
+  color1,
+  color2,
+} = Astro.props
+
+const gradients = [
+  {
+    title: 'Linear Gradient',
+    gradient: `linear-gradient(135deg, ${color1}, ${color2})`,
+  },
+
+  {
+    title: 'Radial Gradient',
+    gradient: `radial-gradient(circle at center, ${color1}, ${color2})`,
+  },
+
+  {
+    title: 'Conic Gradient',
+    gradient: `conic-gradient(from 180deg, ${color1}, ${color2}, ${color1})`,
+  },
+
+  {
+    title: 'Repeating Gradient',
+    gradient: `repeating-linear-gradient(45deg, ${color1} 0px, ${color1} 40px, ${color2} 40px, ${color2} 80px)`,
+  },
+]
+---
+
+<section class="mb-24">
+
+  <div class="mb-10">
+    <h2 class="text-5xl font-black mb-4 tracking-tight">
+      {title}
+    </h2>
+
+    <p class="text-zinc-400 text-lg leading-relaxed max-w-3xl">
+      {description}
+    </p>
+  </div>
+
+  <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+
+    {
+      gradients.map((item) => (
+        <GradientCard
+          title={item.title}
+          gradient={item.gradient}
+        />
+      ))
+    }
+
+  </div>
+</section>

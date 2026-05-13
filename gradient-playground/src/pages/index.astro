@@ -1,0 +1,449 @@
+---
+import MainLayout from '../layouts/MainLayout.astro'
+import Hero from '../components/Hero.astro'
+---
+
+<MainLayout>
+
+  <main class="w-full max-w-[1600px] mx-auto px-6 lg:px-14 py-8 space-y-8">
+
+    <Hero />
+
+    <!-- COLORS -->
+    <section class="grid lg:grid-cols-2 gap-6">
+
+      <!-- COLOR 1 -->
+      <div
+        id="card1"
+        class="rounded-[32px] border border-pink-500/40 bg-[#070910]/90 p-8 shadow-[0_0_40px_rgba(255,0,128,0.08)] transition-all duration-500"
+      >
+
+        <div class="flex items-center justify-between mb-8">
+
+          <div class="flex items-center gap-5">
+
+            <div class="w-14 h-14 rounded-2xl bg-pink-500/20 flex items-center justify-center text-pink-400 font-black text-2xl">
+              01
+            </div>
+
+            <div>
+
+              <h2 class="text-4xl font-black mb-1">
+                Color inicial
+              </h2>
+
+              <p class="text-zinc-500 text-lg">
+                El primer color del degradado
+              </p>
+
+            </div>
+
+          </div>
+
+          <div
+            id="preview1"
+            class="w-16 h-16 rounded-2xl"
+          ></div>
+
+        </div>
+
+        <div class="flex gap-5">
+
+          <input
+            id="picker1"
+            type="color"
+            value="#ff0080"
+            class="w-20 h-20 rounded-3xl overflow-hidden cursor-pointer"
+          />
+
+          <div class="flex-1 relative">
+
+            <input
+              id="color1"
+              type="text"
+              value="#ff0080"
+              class="w-full h-full bg-[#05060A] border border-zinc-800 rounded-2xl px-6 text-2xl font-bold tracking-wide outline-none focus:border-pink-500 transition-all duration-300"
+            />
+
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- COLOR 2 -->
+      <div
+        id="card2"
+        class="rounded-[32px] border border-cyan-500/40 bg-[#070910]/90 p-8 shadow-[0_0_40px_rgba(0,198,255,0.08)] transition-all duration-500"
+      >
+
+        <div class="flex items-center justify-between mb-8">
+
+          <div class="flex items-center gap-5">
+
+            <div class="w-14 h-14 rounded-2xl bg-cyan-500/20 flex items-center justify-center text-cyan-400 font-black text-2xl">
+              02
+            </div>
+
+            <div>
+
+              <h2 class="text-4xl font-black mb-1">
+                Color final
+              </h2>
+
+              <p class="text-zinc-500 text-lg">
+                El segundo color del degradado
+              </p>
+
+            </div>
+
+          </div>
+
+          <div
+            id="preview2"
+            class="w-16 h-16 rounded-2xl"
+          ></div>
+
+        </div>
+
+        <div class="flex gap-5">
+
+          <input
+            id="picker2"
+            type="color"
+            value="#00c6ff"
+            class="w-20 h-20 rounded-3xl overflow-hidden cursor-pointer"
+          />
+
+          <div class="flex-1 relative">
+
+            <input
+              id="color2"
+              type="text"
+              value="#00c6ff"
+              class="w-full h-full bg-[#05060A] border border-zinc-800 rounded-2xl px-6 text-2xl font-bold tracking-wide outline-none focus:border-cyan-500 transition-all duration-300"
+            />
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- MINI PREVIEWS -->
+    <section class="rounded-[32px] border border-zinc-800 bg-[#070910]/90 p-8">
+
+      <div class="grid lg:grid-cols-4 gap-6 items-center">
+
+        <div>
+
+          <h2 class="text-4xl font-black mb-2">
+            Vista rápida
+          </h2>
+
+          <p class="text-zinc-500 text-lg">
+            Previsualización de estilos
+          </p>
+
+        </div>
+
+        <div>
+
+          <p class="text-pink-400 font-bold mb-3 text-xl">
+            Lineal
+          </p>
+
+          <div
+            id="miniLinear"
+            class="h-24 rounded-2xl"
+          ></div>
+
+        </div>
+
+        <div>
+
+          <p class="text-cyan-400 font-bold mb-3 text-xl">
+            Radial
+          </p>
+
+          <div
+            id="miniRadial"
+            class="h-24 rounded-2xl"
+          ></div>
+
+        </div>
+
+        <div>
+
+          <p class="text-purple-400 font-bold mb-3 text-xl">
+            Cónico
+          </p>
+
+          <div
+            id="miniConic"
+            class="h-24 rounded-2xl"
+          ></div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- GRADIENTS -->
+    <section class="grid lg:grid-cols-2 gap-6">
+
+      <!-- LINEAR -->
+      <div class="rounded-[32px] border border-zinc-800 bg-[#070910]/90 p-8">
+
+        <h2 class="text-3xl font-black text-pink-400 mb-6">
+          1. Linear Gradient
+        </h2>
+
+        <div
+          id="linearGradient"
+          class="h-48 rounded-2xl mb-6"
+        ></div>
+
+        <div class="flex items-center justify-between gap-5">
+
+          <code
+            id="linearCode"
+            class="text-green-400 text-lg break-all"
+          ></code>
+
+          <button
+            class="copy-btn border border-zinc-700 rounded-2xl px-5 py-3 hover:bg-white hover:text-black transition-all duration-300"
+            data-copy="linear"
+          >
+            Copiar
+          </button>
+
+        </div>
+
+      </div>
+
+      <!-- RADIAL -->
+      <div class="rounded-[32px] border border-zinc-800 bg-[#070910]/90 p-8">
+
+        <h2 class="text-3xl font-black text-purple-400 mb-6">
+          2. Radial Gradient
+        </h2>
+
+        <div
+          id="radialGradient"
+          class="h-48 rounded-2xl mb-6"
+        ></div>
+
+        <div class="flex items-center justify-between gap-5">
+
+          <code
+            id="radialCode"
+            class="text-green-400 text-lg break-all"
+          ></code>
+
+          <button
+            class="copy-btn border border-zinc-700 rounded-2xl px-5 py-3 hover:bg-white hover:text-black transition-all duration-300"
+            data-copy="radial"
+          >
+            Copiar
+          </button>
+
+        </div>
+
+      </div>
+
+      <!-- CONIC -->
+      <div class="rounded-[32px] border border-zinc-800 bg-[#070910]/90 p-8">
+
+        <h2 class="text-3xl font-black text-pink-400 mb-6">
+          3. Conic Gradient
+        </h2>
+
+        <div
+          id="conicGradient"
+          class="h-48 rounded-2xl mb-6"
+        ></div>
+
+        <div class="flex items-center justify-between gap-5">
+
+          <code
+            id="conicCode"
+            class="text-green-400 text-lg break-all"
+          ></code>
+
+          <button
+            class="copy-btn border border-zinc-700 rounded-2xl px-5 py-3 hover:bg-white hover:text-black transition-all duration-300"
+            data-copy="conic"
+          >
+            Copiar
+          </button>
+
+        </div>
+
+      </div>
+
+      <!-- REPEATING -->
+      <div class="rounded-[32px] border border-zinc-800 bg-[#070910]/90 p-8">
+
+        <h2 class="text-3xl font-black text-purple-400 mb-6">
+          4. Repeating Linear Gradient
+        </h2>
+
+        <div
+          id="repeatingGradient"
+          class="h-48 rounded-2xl mb-6"
+        ></div>
+
+        <div class="flex items-center justify-between gap-5">
+
+          <code
+            id="repeatingCode"
+            class="text-green-400 text-lg break-all"
+          ></code>
+
+          <button
+            class="copy-btn border border-zinc-700 rounded-2xl px-5 py-3 hover:bg-white hover:text-black transition-all duration-300"
+            data-copy="repeating"
+          >
+            Copiar
+          </button>
+
+        </div>
+
+      </div>
+
+    </section>
+
+  </main>
+
+</MainLayout>
+
+<script>
+
+  const color1Input = document.querySelector('#color1')
+  const color2Input = document.querySelector('#color2')
+
+  const picker1 = document.querySelector('#picker1')
+  const picker2 = document.querySelector('#picker2')
+
+  const preview1 = document.querySelector('#preview1')
+  const preview2 = document.querySelector('#preview2')
+
+  const bgGlowLeft = document.querySelector('#bgGlowLeft')
+  const bgGlowRight = document.querySelector('#bgGlowRight')
+
+  const miniLinear = document.querySelector('#miniLinear')
+  const miniRadial = document.querySelector('#miniRadial')
+  const miniConic = document.querySelector('#miniConic')
+
+  const linearGradient = document.querySelector('#linearGradient')
+  const radialGradient = document.querySelector('#radialGradient')
+  const conicGradient = document.querySelector('#conicGradient')
+  const repeatingGradient = document.querySelector('#repeatingGradient')
+
+  const linearCode = document.querySelector('#linearCode')
+  const radialCode = document.querySelector('#radialCode')
+  const conicCode = document.querySelector('#conicCode')
+  const repeatingCode = document.querySelector('#repeatingCode')
+
+  function updateGradients() {
+
+    const color1 = color1Input.value
+    const color2 = color2Input.value
+
+    picker1.value = color1
+    picker2.value = color2
+
+    preview1.style.background = color1
+    preview2.style.background = color2
+
+    bgGlowLeft.style.background = color1
+    bgGlowRight.style.background = color2
+
+	document.documentElement.style.setProperty(
+	'--primary-color',
+	color1
+	)
+
+	document.documentElement.style.setProperty(
+	'--secondary-color',
+	color2
+	)
+
+    const linear =
+      `linear-gradient(135deg, ${color1}, ${color2})`
+
+    const radial =
+      `radial-gradient(circle at center, ${color1}, ${color2})`
+
+    const conic =
+      `conic-gradient(from 180deg, ${color1}, ${color2}, ${color1})`
+
+    const repeating =
+      `repeating-linear-gradient(
+        45deg,
+        ${color1} 0px,
+        ${color1} 40px,
+        ${color2} 40px,
+        ${color2} 80px
+      )`
+
+    linearGradient.style.background = linear
+    radialGradient.style.background = radial
+    conicGradient.style.background = conic
+    repeatingGradient.style.background = repeating
+
+    miniLinear.style.background = linear
+    miniRadial.style.background = radial
+    miniConic.style.background = conic
+
+    linearCode.textContent = linear
+    radialCode.textContent = radial
+    conicCode.textContent = conic
+    repeatingCode.textContent = repeating
+  }
+
+  updateGradients()
+
+  color1Input.addEventListener('input', updateGradients)
+  color2Input.addEventListener('input', updateGradients)
+
+  picker1.addEventListener('input', () => {
+    color1Input.value = picker1.value
+    updateGradients()
+  })
+
+  picker2.addEventListener('input', () => {
+    color2Input.value = picker2.value
+    updateGradients()
+  })
+
+  document.querySelectorAll('.copy-btn').forEach((button) => {
+
+    button.addEventListener('click', () => {
+
+      const type = button.dataset.copy
+
+      let text = ''
+
+      if (type === 'linear') text = linearCode.textContent
+      if (type === 'radial') text = radialCode.textContent
+      if (type === 'conic') text = conicCode.textContent
+      if (type === 'repeating') text = repeatingCode.textContent
+
+      navigator.clipboard.writeText(text)
+
+      button.textContent = 'Copiado!'
+
+      setTimeout(() => {
+        button.textContent = 'Copiar'
+      }, 1500)
+
+    })
+
+  })
+
+</script>
